@@ -23,6 +23,12 @@ Clona uma repositório remoto para um repositório local.
 ### git status 
 Exibe informações como arquivos criados/modificados, dentro ou fora da stage e diferenças entre o repositório local e remoto.
 
+Exe:
+
+`git status` -> Exibe informações
+
+`git status -s` -> Exibe informações resumidas.
+
 `git rebase <nome-da-branch>`
 
 `git checkout <nome-da-branch>`

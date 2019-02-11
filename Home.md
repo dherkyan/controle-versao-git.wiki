@@ -2,12 +2,14 @@
 
 
 ## Clone e Criação de Projetos
-Clona uma repositório remoto para um repositório local.
+
 
 ### init
 Este comando cria um repositório Git vazio - basicamente um diretório .git
 
 ### clone
+Clona uma repositório remoto para um repositório local.
+
 
 `git add .`
 

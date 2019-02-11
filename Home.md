@@ -1,5 +1,9 @@
 Welcome to the controle-versao-git wiki!
 
+`git add .`
+
+`git add <caminho-do-arquivo>`
+
 `git rebase <nome-da-branch>`
 
 `git checkout <nome-da-branch>`

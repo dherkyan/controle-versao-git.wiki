@@ -8,6 +8,8 @@ Welcome to the controle-versao-git wiki!
 
 `git checkout <nome-da-branch>`
 
+`git checkout <hash-do-commit>`
+
 `git checkout -b <nome-da-branch>`
 
 ## Desfazendo Alterações

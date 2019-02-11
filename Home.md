@@ -4,6 +4,7 @@
 ## Clone e Criação de Projetos
 
 ### init
+Este comando cria um repositório Git vazio - basicamente um diretório .git
 
 ### clone
 

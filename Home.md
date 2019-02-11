@@ -20,6 +20,9 @@ Clona uma repositório remoto para um repositório local.
 
 `git add <caminho-do-arquivo>` -> Adiciona o arquivo informado na Stage
 
+### git status 
+Exibe informações como arquivos criados/modificados, dentro ou fora da stage e diferenças entre o repositório local e remoto.
+
 `git rebase <nome-da-branch>`
 
 `git checkout <nome-da-branch>`

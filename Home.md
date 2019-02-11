@@ -14,6 +14,8 @@ Clona uma repositório remoto para um repositório local.
 
 `git clone <url-do-repositorio>`
 
+## Funções Básicas
+
 `git add .`
 
 `git add <caminho-do-arquivo>`

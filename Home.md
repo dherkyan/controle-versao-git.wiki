@@ -34,6 +34,13 @@ Exibe informações como arquivos criados/modificados, dentro ou fora da stage e
 
 `git status -s` -> Exibe informações resumidas.
 
+
+### commit
+Salvar as alterações no repositório. 
+
+**Exe:**
+`git commit -m"Mensagem informativa"`
+
 `git rebase <nome-da-branch>`
 
 `git checkout <nome-da-branch>`

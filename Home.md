@@ -18,7 +18,7 @@ Clona uma repositório remoto para um repositório local.
 
 `git add .` -> Adiciona todos arquivos com modificações na Stage
 
-`git add <caminho-do-arquivo>`
+`git add <caminho-do-arquivo>` -> Adiciona o arquivo informado na Stage
 
 `git rebase <nome-da-branch>`
 

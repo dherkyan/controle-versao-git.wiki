@@ -16,14 +16,19 @@ Clona uma repositório remoto para um repositório local.
 
 ## Funções Básicas
 
+### add
+Adiciona arquivos na Stage. 
+
+**Exe:**
+
 `git add .` -> Adiciona todos arquivos com criados/modificados na Stage
 
 `git add <caminho-do-arquivo>` -> Adiciona o arquivo informado na Stage
 
-### git status 
+### status 
 Exibe informações como arquivos criados/modificados, dentro ou fora da stage e diferenças entre o repositório local e remoto.
 
-Exe:
+**Exe:**
 
 `git status` -> Exibe informações
 

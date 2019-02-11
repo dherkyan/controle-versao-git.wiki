@@ -1,5 +1,12 @@
 # Controle de Versão com Git
 
+
+## Clone e Criação de Projetos
+
+### init
+
+### clone
+
 `git add .`
 
 `git add <caminho-do-arquivo>`

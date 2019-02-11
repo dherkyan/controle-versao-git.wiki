@@ -16,7 +16,7 @@ Clona uma repositório remoto para um repositório local.
 
 ## Funções Básicas
 
-`git add .` -> Adiciona todos arquivos com modificações na Stage
+`git add .` -> Adiciona todos arquivos com criados/modificados na Stage
 
 `git add <caminho-do-arquivo>` -> Adiciona o arquivo informado na Stage
 

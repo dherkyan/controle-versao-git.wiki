@@ -39,7 +39,8 @@ Exibe informações como arquivos criados/modificados, dentro ou fora da stage e
 Salvar as alterações no repositório. 
 
 **Exe:**
-`git commit -m"Mensagem informativa"`
+
+`git commit -m"Mensagem informativa"` -> Salva as alterações
 
 `git rebase <nome-da-branch>`
 

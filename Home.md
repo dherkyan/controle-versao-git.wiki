@@ -50,6 +50,8 @@ Salvar as alterações no repositório.
 
 `git checkout -b <nome-da-branch>`
 
+`git log --oneline --graph`
+
 ## Desfazendo Alterações
 
 ### git reset

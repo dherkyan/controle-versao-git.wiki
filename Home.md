@@ -57,3 +57,10 @@ Salvar as alterações no repositório.
 ### git reset
 
 ### git revert
+
+
+### stash
+Remove as alterações do projeto e Armazena separadamente do código
+`git stash save "Mensagem de Identificação do stash"`
+`git stash list`
+`git stash clear`

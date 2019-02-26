@@ -62,5 +62,14 @@ Salvar as alterações no repositório.
 ### stash
 Remove as alterações do projeto e Armazena separadamente do código
 `git stash save "Mensagem de Identificação do stash"`
+
 `git stash list`
+
 `git stash clear`
+
+`git stash drop stash{x}`
+
+`git stash pop stash{x}`
+
+`git stash apply stash{x}`
+

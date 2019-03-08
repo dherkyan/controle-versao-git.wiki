@@ -56,4 +56,16 @@
 `git push origin release-x.x.x`
 
 
+***
+
+* Integrar a branch **release-x.x.x** com a **develop**
+
+`git checkout develop`
+
+`git merge --no-ff release-x.x.x`
+
+`git push origin develop`
+
+
+
 

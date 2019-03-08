@@ -9,6 +9,8 @@ Branch Features
 
 `git checkout -b features/id`
 
+***
+
 * Concluída a tarefa deve-se fazer o **commit** das alterações.
 
 `git commit -m "[features/id] - Descrição do trabalho desenvolvido"`

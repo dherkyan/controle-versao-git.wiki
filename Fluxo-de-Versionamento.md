@@ -16,6 +16,7 @@ Concluída a tarefa deve-se fazer o **commit** das alterações.
 Após ter realizado o **commit** deve-se fazer a atualização da **develop**
 
 `git checkout develop`
+
 `git pull --rebase`
 
 

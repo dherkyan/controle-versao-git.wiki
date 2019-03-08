@@ -3,8 +3,7 @@
 
 Branch Features
 
-`
-git checkout develop
+Todas **branch feature** deve ter a **develop** como origem
 
-git checkout -b features/id
-`
+`git checkout develop`
+`git checkout -b features/id`

@@ -13,3 +13,9 @@ Concluída a tarefa deve-se fazer o **commit** das alterações.
 
 `git commit -m "[features/id] - Descrição do trabalho desenvolvido"`
 
+Após ter realizado o **commit** deve-se fazer a atualização da **develop**
+
+`git checkout develop`
+`git pull --rebase`
+
+

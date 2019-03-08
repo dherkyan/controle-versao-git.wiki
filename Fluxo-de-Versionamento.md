@@ -39,5 +39,21 @@
 
 
 
+### Branch Release
+
+* Primeiro atualizamos a **develop**
+
+`git checkout develop`
+
+`git pull --rebase`
+
+***
+
+* Criamos a branch **release**
+
+`git checkout -b release-x.x.x develop`
+
+`git push origin release-x.x.x`
+
 
 

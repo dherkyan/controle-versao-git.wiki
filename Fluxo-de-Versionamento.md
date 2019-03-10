@@ -1,6 +1,6 @@
 # Fluxo de Versionamento
 
-![Git WorkFlow](https://drive.google.com/file/d/1UOqpwbbiWYnK7cJtC4tyvfSokn2QPdR9/view?usp=sharing)
+![Git WorkFlow](https://nvie.com/img/git-model@2x.png)
 
 ### Branch Features
 

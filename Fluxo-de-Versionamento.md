@@ -28,7 +28,7 @@
 
 * Após a atualização da **develop**. Integramos nossas alterações com a **develop**
 
-`git checkout task-id`
+`git checkout features/id`
 
 `git rebase develop`
 
@@ -36,7 +36,7 @@
 
 * Após a integração das nossas alterações vamos enviar para o repositório.
 
-`git push origin task-id`
+`git push origin features/id`
 
 
 

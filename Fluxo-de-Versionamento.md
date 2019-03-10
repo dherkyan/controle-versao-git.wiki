@@ -36,7 +36,7 @@
 
 * Após a integração das nossas alterações vamos enviar para o repositório.
 
-`git push origin features/id`
+`git push -f origin features/id`
 
 
 

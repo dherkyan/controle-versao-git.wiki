@@ -52,18 +52,18 @@
 
 * Criamos a branch **release**
 
-`git checkout -b release-x.x.x develop`
+`git checkout -b release/x.x.x develop`
 
-`git push origin release-x.x.x`
+`git push origin release/x.x.x`
 
 
 ***
 
-* Integrar a branch **release-x.x.x** com a **develop**
+* Integrar a branch **release/x.x.x** com a **develop**
 
 `git checkout develop`
 
-`git merge --no-ff release-x.x.x`
+`git merge --no-ff release/x.x.x`
 
 `git push origin develop`
 

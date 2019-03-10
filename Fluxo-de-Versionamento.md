@@ -4,7 +4,7 @@
 
 ### Branch Features
 
-* Todas **branch feature** deve ter a **develop** como origem
+* **branch feature** deve ter a **develop** como origem
 
 `git checkout develop`
 

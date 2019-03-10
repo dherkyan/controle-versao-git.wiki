@@ -2,6 +2,12 @@
 
 ![Git WorkFlow](https://nvie.com/img/git-model@2x.png)
 
+Principais Branches
+O repositório central deve possuir 2 branches principais
+
+* master
+* develop
+
 ### Branch Features
 
 * **branch feature** deve ter a **develop** como origem

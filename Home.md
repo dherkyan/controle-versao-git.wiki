@@ -14,7 +14,9 @@ git init
 ### clone
 Clona uma repositório remoto para um repositório local.
 
-`git clone <url-do-repositorio>`
+```git
+git clone <url-do-repositorio>
+```
 
 `git clone <url-do-repositorio> <nome-do-diretorio>` 
 

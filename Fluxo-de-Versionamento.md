@@ -8,9 +8,17 @@ O repositório central deve possuir 2 branches principais
 * master
 * develop
 
-A branch master é principal branch do projeto, e contém versão do código que está em produção.
+A branch **master** é a principal branch do projeto, e contém versão do código que está em produção.
 
-A branch develop contém o código mais atualizado.
+A branch **develop** contém o código mais atualizado que está em desenvolvimento.
+
+## Outras Branches
+
+A branch **features** contém as funcionalidades que estão sendo desenvolvidas.
+
+A branch **release** Utilizada para como pré lançamento de produção. 
+
+A branch **hotfix** Utilizada para correções urgentes na **branch** master ou **release**.
 
 ### Branch Features
 

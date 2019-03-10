@@ -7,12 +7,16 @@
 ### init
 Este comando cria um repositório Git vazio - basicamente um diretório .git
 
-`git init`
+```git
+git init
+```
 
 ### clone
 Clona uma repositório remoto para um repositório local.
 
 `git clone <url-do-repositorio>`
+
+`git clone <url-do-repositorio> <nome-do-diretorio>` 
 
 ## Funções Básicas
 

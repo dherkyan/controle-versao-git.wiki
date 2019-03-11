@@ -85,6 +85,10 @@ A branch **hotfix** Utilizada para correções urgentes na **branch** master ou 
 
 `git push origin develop`
 
+### Branch Master
 
+Acessar a branch **master**:
+`git checkout master`
+`git pull --rebase`
 
 

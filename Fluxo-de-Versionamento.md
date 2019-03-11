@@ -93,13 +93,22 @@ Acessar a branch **master**:
 
 `git pull --rebase`
 
+***
+
+
 Realize o merge da **master** com a **release**:
 
 `git merge --no-ff release/x.x.x`
 
+***
+
+
 Envie as alterações para o repositório:
 
 `git push origin master`
+
+***
+
 
 Crie a tag na branch **master** com a mesma versão que está no pom.xml:
 

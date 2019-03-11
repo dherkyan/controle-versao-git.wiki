@@ -101,3 +101,9 @@ Envie as alterações para o repositório:
 
 `git push origin master`
 
+Crie a tag na branch **master** com a mesma versão que está no pom.xml:
+
+`git tag -a v1.x.x master`
+
+`git push --tags`
+

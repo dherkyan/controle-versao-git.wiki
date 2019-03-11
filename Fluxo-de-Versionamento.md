@@ -88,7 +88,16 @@ A branch **hotfix** Utilizada para correções urgentes na **branch** master ou 
 ### Branch Master
 
 Acessar a branch **master**:
+
 `git checkout master`
+
 `git pull --rebase`
 
+Realize o merge da **master** com a **release**:
+
+`git merge --no-ff release/x.x.x`
+
+Envie as alterações para o repositório:
+
+`git push origin master`
 

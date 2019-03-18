@@ -20,6 +20,29 @@ git clone <url-do-repositorio>
 
 `git clone <url-do-repositorio> <nome-do-diretorio>` 
 
+## Adicionando informações básicas no Git
+Cada vez que é realizado um `commit `no git ele utiliza as informações para identificar o autor do `commit`
+
+```bash
+git config --global user.name "informe seu nome"
+```
+
+```bash
+git config --global user.email "inform seu nome"
+```
+
+Para ver as informações armazenadas execute o mesmo comando, porém sem os parâmetros
+```bash
+git config --global user.name
+
+Nome informado
+```
+
+```bash
+git config --global user.email
+E-mail informado
+```
+
 ## Funções Básicas
 
 ### add

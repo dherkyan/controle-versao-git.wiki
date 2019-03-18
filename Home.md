@@ -34,13 +34,12 @@ git config --global user.email "inform seu nome"
 Para ver as informações armazenadas execute o mesmo comando, porém sem os parâmetros
 ```bash
 git config --global user.name
-
-Nome informado
+-- nome informado
 ```
 
 ```bash
 git config --global user.email
-E-mail informado
+-- e-mail informado
 ```
 
 ## Funções Básicas

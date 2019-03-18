@@ -25,7 +25,7 @@ git config --global user.email
 
 Para visualizar as informações armazenadas podemos utilizar o comando
 ```bash
-git config --global --lst
+git config --global --list
 ```
 
 ## Funções Básicas

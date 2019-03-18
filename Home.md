@@ -1,25 +1,6 @@
 # Controle de Versão com Git
 
 
-## Clone e Criação de Projetos
-
-
-### init
-Este comando cria um repositório Git vazio - basicamente um diretório .git
-
-```git
-git init
-```
-
-### clone
-Clona uma repositório remoto para um repositório local.
-
-```git
-git clone <url-do-repositorio>
-```
-
-`git clone <url-do-repositorio> <nome-do-diretorio>` 
-
 ## Adicionando informações básicas no Git
 Cada vez que é realizado um `commit `no git ele utiliza as informações para identificar o autor do `commit`
 
@@ -48,6 +29,26 @@ git config --global --lst
 ```
 
 ## Funções Básicas
+
+
+## Clone e Criação de Projetos
+
+
+### init
+Este comando cria um repositório Git vazio - basicamente um diretório .git
+
+```git
+git init
+```
+
+### clone
+Clona uma repositório remoto para um repositório local.
+
+```git
+git clone <url-do-repositorio>
+```
+
+`git clone <url-do-repositorio> <nome-do-diretorio>` 
 
 ### add
 Adiciona arquivos na Stage. 

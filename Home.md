@@ -1,3 +1,7 @@
+`git clone https://github.com/tdstecnologia/curso-java-task-01.git`
+
+`git clone https://github.com/tdstecnologia/curso-java-task-01.git tasks`
+
 # Controle de Versão com Git
 
 

@@ -42,6 +42,11 @@ git config --global user.email
 -- e-mail informado
 ```
 
+Para visualizar as informações armazenadas podemos utilizar o comando
+```bash
+git config --global --lst
+```
+
 ## Funções Básicas
 
 ### add

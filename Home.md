@@ -1,3 +1,16 @@
+`git checkout develop`
+`git checkout -b task-x`
+`git checkout develop`
+`git pull --rebase`
+`git checkout -b task-x`
+`git rebase develop`
+`git push origin task-x`
+
+
+`git status`
+
+`git log --oneline --graph`
+
 `git clone https://github.com/tdstecnologia/curso-java-task-01.git`
 
 `git clone https://github.com/tdstecnologia/curso-java-task-01.git tasks`

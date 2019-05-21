@@ -128,13 +128,14 @@ Remove as alterações do projeto e Armazena separadamente do código
 
 Criando alias para comandos comuns
 
-`git go` para fazer o checkout
+* alias `git go` para fazer o checkout
 
 `
 git config --global alias.go checkout
 `
 
-`git graph` para fazer o log
+* alias `git graph` para fazer o log
+
 `
 git config --global alias.graph 'log --oneline --graph'
 `
